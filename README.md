@@ -1,5 +1,4 @@
-﻿# template-FastAPI-Next.js
-
+﻿# Webアプリ作成用最低限のテンプレートです。
 Docker Compose で動かせる `FastAPI + Next.js` テンプレートです。
 
 ## 構成
